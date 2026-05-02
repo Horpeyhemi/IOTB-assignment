@@ -1,0 +1,46 @@
+Executive Summary (2–3 sentences)
+Clearly state:
+
+Are sales increasing, decreasing, or stable?
+The data shows that the sales price lack constancy, the sales is constant but flunctates over the  period.
+
+Overall business health
+60/100. It is Decent but not balanced. 
+
+2. Visual Evidence (MANDATORY)
+You must include screenshots of your work.
+
+Important Requirement
+Your screenshots must show formulas:
+
+Either click on a cell (formula visible in formula bar), OR
+Press Ctrl + ~ to display all formulas
+Required Screenshots
+Include:
+
+Representative Performance Table
+Yearly Summary Table
+Any additional analysis tables
+How to Add Images
+Save screenshots in /images folder
+Reference them in README like this:
+![Representative Table](images/rep_table.png) -  Example below
+Table Description
+
+3. Business Recommendations
+Answer clearly:
+
+Efficiency
+
+Which Sales Rep has the highest transaction count but not the highest revenue?
+There is no onw with the highest transaction count who doesnt ahve the highest revenue. Tola is winning on both sides.
+
+What does this suggest about their sales behaviour? Trend Analysis
+There is no competition betwen them.
+
+Based on yearly performance:
+Should the company hire more staff in 2013 or reduce?
+NO
+
+Explain your reasoning
+All the sales rep are doing amazingly well, trhey all meet up with the target, all they need is a little training. If the company hire new staff, they dont know what those ones will bring to the table and it might affect the sales. The staff just need a little training.
